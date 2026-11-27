@@ -1,0 +1,6 @@
+# Arquivos gerados pela compilação
+bin/
+*.class
+
+# Arquivos de log
+*.log
